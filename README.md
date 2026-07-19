@@ -1,74 +1,37 @@
-\# Pandas Data Analysis \& Visualization
+# 📊 Pandas Data Analysis & Visualization
 
+A Python project demonstrating data cleaning, analysis, and visualization using Pandas, NumPy, and Matplotlib.
 
+---
 
-A data analysis project using Python, Pandas, and Matplotlib.
+## 🚀 Features
 
+- Data Loading
+- Data Cleaning
+- Exploratory Data Analysis
+- Statistical Summary
+- Data Visualization
 
+---
 
-\## Features
+## 🛠️ Tech Stack
 
+- Python
+- Pandas
+- NumPy
+- Matplotlib
 
+---
 
-\- Data loading and cleaning
-
-\- Exploratory Data Analysis (EDA)
-
-\- Statistical summaries
-
-\- Data visualization using Matplotlib
-
-\- Insights from the dataset
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Matplotlib
-
-\- Jupyter Notebook
-
-
-
-\## How to Run
-
-
-
-1\. Install dependencies:
-
-
+## ▶️ Run
 
 ```bash
-
 pip install -r requirements.txt
-
+jupyter notebook pandas_data_analysis.ipynb
 ```
 
+---
 
-
-2\. Open the notebook:
-
-
-
-```bash
-
-jupyter notebook pandas\_data\_analysis.ipynb
-
-```
-
-
-
-\## Author
-
-
+## 👩‍💻 Author
 
 Srushti Kolawale
-
